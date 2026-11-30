@@ -1,0 +1,33 @@
+Ucitani racuni:
+
+Datum: 2026-01-05
+Banana, 4, 1.600000
+Jabuka, 2, 2.500000
+Mlijeko, 1, 1.200000
+
+Datum: 2026-01-15
+Banana, 2, 1.500000
+Crni kruh, 1, 2.000000
+Mlijeko, 3, 1.200000
+
+Datum: 2026-02-10
+Crni kruh, 2, 2.000000
+Jabuka, 3, 2.300000
+Sir, 1, 4.500000
+
+1 - Upit za artikl
+0 - Izlaz
+Odabir: 1
+
+Unesite naziv artikla: Banana
+Unesite pocetni datum (YYYY-MM-DD): 2026-01-01
+Unesite zavrsni datum (YYYY-MM-DD): 2026-01-31
+
+Rezultati upita:
+Artikl: Banana
+Ukupna kolicina: 6
+Ukupno potroseno: 9.400000 EUR
+
+1 - Upit za artikl
+0 - Izlaz
+Odabir:
